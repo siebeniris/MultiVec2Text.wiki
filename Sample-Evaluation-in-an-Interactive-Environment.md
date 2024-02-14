@@ -1,11 +1,11 @@
 
 
-# 1. redirect to the repository:
+## 1. redirect to the repository:
 ```
 cd MultiVec2Text
 ```
 
-# 2. run interactive mode using singularity container and activate the conda environment (make sure the computing node has GPUs).
+## 2. run interactive mode using singularity container and activate the conda environment (make sure the computing node has GPUs).
 ```
 srun --gres=gpu:1 --time=12:00:00 --pty singularity shell --nv ~/pytorch_23.10-py3.sif 
 
@@ -14,15 +14,15 @@ conda activate v2t
 
 ```
 
-# 3. run the following command to evaluate.
+## 3. run the following command to evaluate.
 
-## 3.1. define your own samples:
+### 3.1. define your own samples:
 ```
 samples = ["ford wird aufgefordert 1,3 millionen suvs wegen abgasen zurückzurufen" ,"ford urged to recall 1.3 million suvs over exhaust fumes", "ford instó a retirar 1.3 millones suvs por el escape de humos", "ford doit rappeler 1,3 million de suv en raison des gaz d'échappement."]
 
 ```
 
-## 3.2. evaluate:
+### 3.2. evaluate:
 ```
 from eval_samples import *
 
