@@ -11,7 +11,7 @@ srun --gres=gpu:1 --time=12:00:00 --pty singularity shell --nv ~/pytorch_23.10-p
 
 source /home/cs.aau.dk/xxx/miniconda3/etc/profile.d/conda.sh
 conda activate v2t
-
+python # get into python terminal
 ```
 
 ## 3. run the following command to evaluate.
