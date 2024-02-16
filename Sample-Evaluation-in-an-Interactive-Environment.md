@@ -9,7 +9,7 @@ cd MultiVec2Text
 ```
 srun --gres=gpu:1 --time=12:00:00 --pty singularity shell --nv ~/pytorch_23.10-py3.sif 
 
-source /home/cs.aau.dk/xxx/miniconda3/etc/profile.d/conda.sh
+source /home/xxxx/xxxx/miniconda3/etc/profile.d/conda.sh
 conda activate v2t
 python # get into python terminal
 ```
@@ -26,7 +26,7 @@ samples = ["ford wird aufgefordert 1,3 millionen suvs wegen abgasen zurückzuruf
 ```
 from eval_samples import *
 
-model_path="xxx/t5_me5_base_mtg_en_fr_de_es_5m_32_corrector"
+model_path="yiyic/t5_me5_base_mtg_en_fr_de_es_5m_32_corrector"
 
 experiment, trainer = analyze_utils.load_experiment_and_trainer_from_pretrained(
         model_path, use_less_data=3000)
