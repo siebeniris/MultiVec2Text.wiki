@@ -36,7 +36,7 @@ trainer, device = trainer_attributes(trainer, experiment)
 # define correction steps
 trainer.num_gen_recursive_steps = 10
 # define sbeam 
-trainer.sequence_beam_width = 0
+trainer.sequence_beam_width = 1
 
 # evaluate samples.
 evaluate_samples(trainer, device, samples)
