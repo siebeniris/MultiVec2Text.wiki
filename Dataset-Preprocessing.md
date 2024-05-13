@@ -4,7 +4,7 @@ folder: `data_preprocessing`
 `dedup_oscar.sh`
 
 deduplicating oscar corpus with [text-dedup](https://github.com/ChenghaoMou/text-dedup/tree/main) (thank the contributors for their great work!)
- 
+- install `python3 -m pip install git+https://github.com/ChenghaoMou/text-dedup`
 
 2. quality control
 
