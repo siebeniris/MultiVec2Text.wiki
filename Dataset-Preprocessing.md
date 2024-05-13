@@ -18,3 +18,5 @@ refer to [paper](https://arxiv.org/pdf/2201.06642)
 * footer: works in the same way on the tail of the document.
 
 for embedding inversion: we remove "tiny" and "header" annotated datasets.
+
+`python oscar.py amh_Latn output/am`
