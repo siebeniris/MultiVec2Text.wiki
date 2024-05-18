@@ -36,4 +36,15 @@ singularity shell $SIF
 4.1 install requirements:
 `pip install -r requirements.txt`
 
+4.2 setup wandb
+```
+wandb login
+```
+input the wandb token
+
+4.3 setup accelerate 
+```
+accelerate config
+````
+multi-gpu, num_machines=1, no meixed_precision, etc.
 
